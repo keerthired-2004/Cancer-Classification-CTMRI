@@ -1,0 +1,5 @@
+Dataset/
+features/
+__pycache__/
+venv/
+*.npy
